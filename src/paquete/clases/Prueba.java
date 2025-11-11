@@ -8,6 +8,6 @@ package paquete.clases;
  *
  * @author L33201
  */
-public class Prueba {
-    
+public class Prueba
+{
 }
